@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ideasoy79.github.io/nowcook/sitemap.xml
+Sitemap: https://ideasoy79.github.io/nowcook-recipe/sitemap.xml
